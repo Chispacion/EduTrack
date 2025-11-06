@@ -1,0 +1,14 @@
+[
+    {
+        "usuario": "juan123",
+        "password_hash": "$2y$10$IWSVFV6tAC\/GvgEyqQSV.u0ZxKASVi2f892YqTPwY4VOS1Jghm2Oq"
+    },
+    {
+        "usuario": "admin123",
+        "password_hash": "$2y$10$7bmR3LgdAHiaaozu703iseKha7zLA33vtIZClbsI2G2nyJhcD6Yba"
+    },
+    {
+        "usuario": "Sebastian1",
+        "password_hash": "$2y$10$nH\/oWIOVXCQSFkhQTn6P5uL11h0Aqv5qa7e9tjl.8VyUfuel003Gq"
+    }
+]

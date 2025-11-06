@@ -1,0 +1,24 @@
+{
+    "Sebastian1": [
+        {
+            "nombre": "Juan",
+            "asignatura": "Matematicas",
+            "nota": "1.0"
+        },
+        {
+            "nombre": "Juan Pérez",
+            "asignatura": "Matemáticas",
+            "nota": "4.5"
+        },
+        {
+            "nombre": "Laura Gómez",
+            "asignatura": "Ciencias",
+            "nota": "3.8"
+        },
+        {
+            "nombre": "Carlos Ruiz",
+            "asignatura": "Historia",
+            "nota": "4.2"
+        }
+    ]
+}
